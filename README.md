@@ -71,7 +71,7 @@ We  try to put the team member's name, who does a push at the start of the branc
 ---
 ## Use of AI
 
-|   AI    |                         for what                         |          when           |
-| :-----: | :------------------------------------------------------: | :---------------------: |
-| Claude  | explaining concepts and providing a better understanding | through out the project |
-| ChatGPT | explaining concepts and providing a better understanding | through out the project |
+|   AI    |                         for what                         |   who    |          when           |
+| :-----: | :------------------------------------------------------: | :------: | :---------------------: |
+| Claude  | explaining concepts and providing a better understanding | everyone | through out the project |
+| ChatGPT | explaining concepts and providing a better understanding | everyone | through out the project |
