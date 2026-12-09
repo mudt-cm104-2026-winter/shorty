@@ -2,10 +2,21 @@
 
 ## What this is
 
-`SHORTY` is a simple URL shortener that uses Python and FastAPI for its backend. It generates five random letters, both upper and lower case, for each valid link. The frontend is kept simple on purpose so there is no useless stuff.
+`SHORTY` is a simple URL shortener that uses Python and FastAPI for its backend. It generates five random letters, both uppercase and lowercase, for each valid link. The frontend is kept simple on purpose so there is no useless stuff.
 
 ---
 ## How to run it
+
+
+### With Docker
+  
+  bash
+
+  docker build -t shorty .
+  
+  docker run -p 8000:8000 shorty
+
+Then open http://127.0.0.1:8000 in your browser.
 
 
 ### With Python
@@ -26,7 +37,7 @@ uvicorn app.main:app --reload
 
 Then open http://127.0.0.1:8000 in your browser. Stop it with `Ctrl+C`.
 
-The entries are kept in memory: after a restart the list is empty again.
+The entries are kept in memory: after a restart, the list is empty again.
 
 ---
 ## Team
