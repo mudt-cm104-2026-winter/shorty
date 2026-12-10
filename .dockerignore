@@ -1,0 +1,12 @@
+.git
+.github
+.gitignore
+.venv
+.env
+**/__pycache__
+data
+docs
+*.md
+LICENSE
+dockerfile
+.dockerignore
