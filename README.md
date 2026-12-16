@@ -9,15 +9,19 @@
 
 
 ### With Docker
-  
-  bash
 
-  docker build -t shorty .
-  
-  docker run -p 8000:8000 shorty
+```bash
+docker run -d --name shorty -p 8080:8000 izqkk/team-01:v1
+```
 
-Then open http://127.0.0.1:8000 in your browser.
+Then open http://localhost:8080 in your browser.
 
+Or build it yourself:
+
+```bash
+docker build -t shorty .
+docker run --rm -p 8080:8000 shorty
+```
 
 ### With Python
 
